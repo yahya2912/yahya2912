@@ -1,4 +1,4 @@
-# Hi, I'm Yahya 👋
+# Yahya
 
 I'm an engineering student at **THGA Bochum**, studying **Informationstechnik und Digitalisierung**.
 
