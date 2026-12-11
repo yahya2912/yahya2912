@@ -1,44 +1,27 @@
-# Yahya
+# Hi, I'm Yahya
 
-I'm an engineering student at **THGA Bochum**, studying **Informationstechnik und Digitalisierung**.
+I study Informationstechnik und Digitalisierung at THGA Bochum. Most of what I build runs on microcontrollers.
 
-I'm especially interested in **embedded systems**, **IoT**, and **computer vision**. I enjoy building projects that connect hardware and software into complete working systems.
+Right now I'm writing my bachelor thesis on machine learning on MCUs: I run a random forest and a small INT8 CNN on an STM32F411, measure how much energy each one needs per inference with an STLINK-V3PWR, and then do the same on the STM32N6 with its NPU. The code will go public once the thesis is done.
 
-## Featured Projects
+What I'm into at the moment:
 
-- ♟️ [Chess Club Tournament & Rating Manager](https://github.com/yahya2912/chess-club-manager)  
-  Self-hosted desktop application using **PostgreSQL, FastAPI, tkinter, Docker Compose, pytest, LaTeX, and GitHub Actions**.
+- TinyML: getting models small and fast enough for a Cortex-M
+- Measuring power properly instead of trusting datasheets
+- Embedded C, bare metal where it makes sense, and my own PCBs
 
-- 📷 [Digital Camera System](https://github.com/yahya2912/arduino-nano-esp32-ov7670)  
-  Embedded camera project based on an **Arduino Nano ESP32** and **OV7670** image sensor.
+## Projects
 
-- 🎛️ [PID Controller](https://github.com/yahya2912/pid-controller-c)
+- [arduino-nano-esp32-ov7670](https://github.com/yahya2912/arduino-nano-esp32-ov7670): a small camera on a custom PCB (Arduino Nano ESP32 + OV7670) for spotting corrosion
+- [chess-club-manager](https://github.com/yahya2912/chess-club-manager): tournament and Elo rating manager for a chess club. PostgreSQL, FastAPI, tkinter, Docker Compose
+- [pid-controller-c](https://github.com/yahya2912/pid-controller-c): PID controller in C
+- [digital-clock](https://github.com/yahya2912/digital-clock): 7-segment clock in C
+- [digital-journal](https://github.com/yahya2912/digital-journal): a journal to replace my paper one
 
-- 🕒 [Digital Clock](https://github.com/yahya2912/digital-clock)
+## Tools I use
 
-- 📓 [Digital Journal](https://github.com/yahya2912/digital-journal)
+C, C++, Python, a bit of Java and SQL. STM32 (CubeMX, CMake, ST Edge AI), ESP32, AVR. KiCad for boards. FastAPI, PostgreSQL and Docker when a project needs a backend.
 
-## Technologies
+## Channels I watch
 
-**Languages**  
-C · C++ · Python · Java · SQL
-
-**Backend & Data**  
-FastAPI · PostgreSQL · Docker Compose · pytest
-
-**Embedded & IoT**  
-ESP32 · AVR · I²C · SPI · UART · LoRaWAN · KiCad
-
-**Tools & Platforms**  
-Git · Linux
-
-## What I Like Building
-
-- Embedded systems and custom PCBs
-- IoT devices and sensor systems
-- Low-level C/C++ projects
-
-## Developers I Like
-
-- [Sebastian Lague](https://www.youtube.com/@SebastianLague)
-- [Tsoding Daily](https://www.youtube.com/@TsodingDaily)
+[Sebastian Lague](https://www.youtube.com/@SebastianLague) and [Tsoding Daily](https://www.youtube.com/@TsodingDaily).
